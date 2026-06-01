@@ -1,1 +1,1 @@
-# solution-architecture-1
+# Solution-DiamondUniverse
